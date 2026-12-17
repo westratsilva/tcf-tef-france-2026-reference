@@ -2,7 +2,7 @@
 
 Open-data reference and interactive checker for **IRCC NCLC 4 to 10 cutoffs** (TCF Canada and TEF Canada), **Express Entry CRS French bonus rules**, and **France 2026 immigration language & Examen Civique requirements** (effective January 1, 2026).
 
-- **Live interactive tool (GitHub Pages):** [https://silvagb-spec.github.io/tcf-tef-france-2026-reference/](https://silvagb-spec.github.io/tcf-tef-france-2026-reference/)
+- **Live interactive tool (GitHub Pages):** [https://westratsilva.github.io/tcf-tef-france-2026-reference/](https://westratsilva.github.io/tcf-tef-france-2026-reference/)
 - **Open-data JSON file:** [`tcf_tef_france_2026_cutoffs.json`](tcf_tef_france_2026_cutoffs.json)
 - **Full practice platform (free mocks & tools):** [FrancoPath (francopath.com)](https://francopath.com/)
 
