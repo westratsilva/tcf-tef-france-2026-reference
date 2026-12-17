@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TCF Canada, TEF Canada &amp; France 2026 Official Cutoffs &amp; Quick Checker (Open Data)</title>
+<meta name="description" content="Free interactive open-data reference for IRCC TCF Canada and TEF Canada NCLC 4 to 10 cutoffs, Express Entry CRS French bonus rules, and France 2026 immigration language and Examen Civique thresholds.">
+<link rel="canonical" href="https://silvagb-spec.github.io/tcf-tef-france-2026-reference/">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "TCF Canada, TEF Canada & France 2026 Official Cutoffs & Quick Checker",
+    "url": "https://silvagb-spec.github.io/tcf-tef-france-2026-reference/",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "FrancoPath",
+      "url": "https://francopath.com/"
+    },
+    "description": "Interactive converter for IRCC TCF Canada and TEF Canada NCLC 4 to 10 scores, Express Entry CRS French bonus eligibility, and France 2026 residence and citizenship language and Examen Civique requirements."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "TCF Canada, TEF Canada & France 2026 Official Cutoffs Open Dataset",
+    "description": "Structured JSON dataset of IRCC NCLC 4 to 10 score thresholds for TCF Canada and TEF Canada (Equivalence ancien score), Express Entry CRS French bonus criteria, and France 2026 CEFR and Examen Civique rules effective January 1, 2026.",
+    "url": "https://silvagb-spec.github.io/tcf-tef-france-2026-reference/tcf_tef_france_2026_cutoffs.json",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "dateModified": "2026-12-17",
+    "creator": {
+      "@type": "Organization",
+      "name": "FrancoPath",
+      "url": "https://francopath.com/"
+    },
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://silvagb-spec.github.io/tcf-tef-france-2026-reference/tcf_tef_france_2026_cutoffs.json"
+      }
+    ]
+  }
+]
+</script>
+<style>
+:root{
+  --ink:#132238;
+  --muted:#516074;
+  --line:#dce2ea;
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --accent:#1d4ed8;
+  --accent-soft:#e8f0fe;
+  --ok-bg:#e6f6ec;
+  --ok-ink:#115e32;
+  --warn-bg:#fff5db;
+  --warn-ink:#7c4a03;
+  --gold:#f5c542;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:1060px;margin:0 auto;padding:20px 16px 48px}
+.eyebrow{font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);margin:0 0 6px}
+h1{font-size:clamp(1.45rem,4.2vw,2.15rem);line-height:1.2;margin:0 0 10px}
+h2{font-size:clamp(1.15rem,3vw,1.45rem);line-height:1.25;margin:0 0 10px}
+h3{font-size:1.02rem;line-height:1.3;margin:0 0 8px}
+.lead{color:var(--muted);max-width:780px;margin:0 0 18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:var(--ink);color:#fff;border-radius:14px;padding:16px 18px;margin:0 0 20px}
+.cta p{margin:0;max-width:650px;font-size:.95rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;font-weight:700;text-decoration:none;padding:10px 14px;border-radius:10px;font-size:.9rem;text-align:center}
+.btn-primary{background:var(--gold);color:var(--ink)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.26)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.tab{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;font-size:.92rem;padding:10px 14px;border-radius:10px;cursor:pointer;transition:background .15s,border-color .15s}
+.tab:hover{border-color:var(--accent)}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.panel{display:none}
+.panel.active{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 18px;box-shadow:0 1px 2px rgba(19,34,56,.04)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:12px 0}
+.field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.field label{font-size:.82rem;font-weight:700;color:var(--muted)}
+.field input,.field select{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%;min-width:0}
+.checks{display:flex;flex-wrap:wrap;gap:14px;margin:12px 0}
+.check{display:flex;align-items:center;gap:8px;font-size:.92rem;cursor:pointer}
+.check input{width:17px;height:17px;accent-color:var(--accent)}
+.result{border-radius:12px;padding:14px 16px;margin-top:12px;border:1px solid var(--line);background:#f8fafc}
+.result.ok{background:var(--ok-bg);border-color:#b7e4c7;color:var(--ok-ink)}
+.result.warn{background:var(--warn-bg);border-color:#f3d58d;color:var(--warn-ink)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:.82rem;font-weight:700;background:var(--accent-soft);color:var(--accent)}
+.badge.ok{background:#d8f3dc;color:var(--ok-ink)}
+.badge.warn{background:#ffe8a3;color:var(--warn-ink)}
+.table-wrap{width:100%;overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:.93rem}
+th{background:#eef2f7;font-size:.8rem;text-transform:uppercase;letter-spacing:.03em;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+tr.hl{background:#f0f7ff;font-weight:600}
+.links-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:12px}
+.link-card{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;transition:border-color .15s}
+.link-card:hover{border-color:var(--accent)}
+.link-card strong{display:block;font-size:.94rem;color:var(--accent);margin-bottom:3px}
+.link-card span{display:block;font-size:.83rem;color:var(--muted)}
+.note{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+footer a{color:var(--accent)}
+@media (max-width:640px){
+  .wrap{padding:16px 12px 40px}
+  .cta-actions{width:100%}
+  .cta-actions .btn{flex:1 1 100%}
+  .tab{flex:1 1 100%;text-align:left}
+  .grid{grid-template-columns:1fr 1fr}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tr{border-bottom:8px solid var(--bg);padding:6px 0}
+  td{border:0;padding:5px 12px}
+  td::before{content:attr(data-l);display:block;font-size:.72rem;text-transform:uppercase;color:var(--muted);font-weight:700}
+}
+@media (max-width:390px){
+  .grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="eyebrow">Open Data Reference (Updated December 2026)</p>
+  <h1>TCF Canada, TEF Canada &amp; France 2026 Official Cutoffs &amp; Quick Checker (Open Data)</h1>
+  <p class="lead">Fast, zero-dependency reference for official IRCC NCLC 4 to 10 score tables (TCF Canada and TEF Canada), Express Entry CRS French bonus thresholds, and France 2026 immigration language and Examen Civique rules effective January 1, 2026.</p>
+
+  <div class="cta">
+    <p><strong>Need full timed mocks or calibrated AI writing feedback?</strong> Practice TCF Canada, TEF Canada, TCF IRN, and the 40-question Examen Civique free on FrancoPath (no card required).</p>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href="https://francopath.com/tcf-canada/mock-test/">Free TCF Canada Mock</a>
+      <a class="btn btn-ghost" href="https://francopath.com/tools/writing-checker/">Free Writing Checker</a>
+    </div>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="Reference sections">
+    <button class="tab" role="tab" id="tab-tcf" aria-selected="true" aria-controls="panel-tcf">1. TCF Canada to NCLC 4-10</button>
+    <button class="tab" role="tab" id="tab-tef" aria-selected="false" aria-controls="panel-tef">2. TEF Canada to NCLC 4-10</button>
+    <button class="tab" role="tab" id="tab-fr" aria-selected="false" aria-controls="panel-fr">3. France 2026 &amp; Examen Civique</button>
+  </div>
+
+  <!-- TAB 1: TCF CANADA -->
+  <section class="panel active" id="panel-tcf" role="tabpanel" aria-labelledby="tab-tcf">
+    <div class="card">
+      <h2>TCF Canada to NCLC 4-10 Quick Converter</h2>
+      <p class="note" style="margin-top:0">Enter your 4 TCF Canada scores to see your NCLC level per skill and indicative Express Entry CRS French bonus.</p>
+      <div class="grid">
+        <div class="field">
+          <label for="tcf-co">Listening (CO, 0 to 699)</label>
+          <input id="tcf-co" type="number" min="0" max="699" value="470" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="tcf-ce">Reading (CE, 0 to 699)</label>
+          <input id="tcf-ce" type="number" min="0" max="699" value="465" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="tcf-ee">Writing (EE, 0 to 20)</label>
+          <input id="tcf-ee" type="number" min="0" max="20" value="11" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="tcf-eo">Speaking (EO, 0 to 20)</label>
+          <input id="tcf-eo" type="number" min="0" max="20" value="10" inputmode="numeric">
+        </div>
+      </div>
+      <div class="checks">
+        <label class="check">
+          <input id="tcf-en" type="checkbox" checked>
+          <span>I also have English CLB 5+ in all 4 skills (IELTS / CELPIP / PTE Core)</span>
+        </label>
+      </div>
+      <div class="result" id="tcf-out" aria-live="polite"></div>
+      <p class="note">Next step: run a full timed test on <a href="https://francopath.com/tcf-canada/mock-test/">FrancoPath TCF Canada Mock Test</a> or grade a draft with the <a href="https://francopath.com/tools/writing-checker/">Free Writing Checker</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>Official IRCC TCF Canada NCLC 4 to 10 Table</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>NCLC Level</th>
+              <th>Listening (CO /699)</th>
+              <th>Reading (CE /699)</th>
+              <th>Writing (EE /20)</th>
+              <th>Speaking (EO /20)</th>
+            </tr>
+          </thead>
+          <tbody id="tcf-rows"></tbody>
+        </table>
+      </div>
+      <p class="note">Highlight row: NCLC 7 is the minimum threshold across all 4 skills to unlock the Express Entry French-language category and CRS French bonus (+25 pts French only, or +50 pts with English CLB 5+).</p>
+    </div>
+  </section>
+
+  <!-- TAB 2: TEF CANADA -->
+  <section class="panel" id="panel-tef" role="tabpanel" aria-labelledby="tab-tef">
+    <div class="card">
+      <h2>TEF Canada to NCLC 4-10 Quick Converter (Equivalence ancien score)</h2>
+      <p class="note" style="margin-top:0">Uses the official IRCC "Equivalence ancien score" scale shown on TEF Canada score reports for Express Entry.</p>
+      <div class="grid">
+        <div class="field">
+          <label for="tef-co">Listening (CO, 0 to 360)</label>
+          <input id="tef-co" type="number" min="0" max="360" value="255" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="tef-ce">Reading (CE, 0 to 300)</label>
+          <input id="tef-ce" type="number" min="0" max="300" value="215" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="tef-ee">Writing (EE, 0 to 450)</label>
+          <input id="tef-ee" type="number" min="0" max="450" value="320" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="tef-eo">Speaking (EO, 0 to 450)</label>
+          <input id="tef-eo" type="number" min="0" max="450" value="315" inputmode="numeric">
+        </div>
+      </div>
+      <div class="checks">
+        <label class="check">
+          <input id="tef-en" type="checkbox" checked>
+          <span>I also have English CLB 5+ in all 4 skills (IELTS / CELPIP / PTE Core)</span>
+        </label>
+      </div>
+      <div class="result" id="tef-out" aria-live="polite"></div>
+      <p class="note">Next step: practice timed sections on <a href="https://francopath.com/tef-canada/mock-test/">FrancoPath TEF Canada Mock Test</a> or check prep budgets in our <a href="https://francopath.com/guides/tcf-tef-prep-prices-2026/">2026 TCF &amp; TEF Prep Prices Guide</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>Official IRCC TEF Canada NCLC 4 to 10 Table (Equivalence ancien score)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>NCLC Level</th>
+              <th>Listening (CO /360)</th>
+              <th>Reading (CE /300)</th>
+              <th>Writing (EE /450)</th>
+              <th>Speaking (EO /450)</th>
+            </tr>
+          </thead>
+          <tbody id="tef-rows"></tbody>
+        </table>
+      </div>
+      <p class="note">Highlight row: NCLC 7 across all 4 skills unlocks Express Entry French-language draws and the +25 / +50 CRS bonus.</p>
+    </div>
+  </section>
+
+  <!-- TAB 3: FRANCE 2026 & EXAMEN CIVIQUE -->
+  <section class="panel" id="panel-fr" role="tabpanel" aria-labelledby="tab-fr">
+    <div class="card">
+      <h2>France 2026 Immigration Law &amp; Examen Civique Quick Checker</h2>
+      <p class="note" style="margin-top:0">Effective January 1, 2026 (Decree no. 2025-648 and Order of 10 October 2025). Indicative guide; always confirm with your prefecture or service-public.gouv.fr.</p>
+      <div class="grid" style="grid-template-columns:1fr">
+        <div class="field">
+          <label for="fr-proc">Select your French immigration procedure</label>
+          <select id="fr-proc">
+            <option value="csp">First multi-year residence card (Carte de sejour pluriannuelle, CSP, 2 to 4 years)</option>
+            <option value="cr">First 10-year resident card (Carte de resident, CR)</option>
+            <option value="naturalisation">French citizenship (Naturalisation by decree or nationality by marriage)</option>
+          </select>
+        </div>
+      </div>
+      <div class="checks">
+        <label class="check"><input id="fr-diploma" type="checkbox"><span>I hold an accepted French diploma at or above the required level</span></label>
+        <label class="check"><input id="fr-65" type="checkbox"><span>I am over 65 years old</span></label>
+        <label class="check"><input id="fr-health" type="checkbox"><span>I have a medical certificate for disability or chronic health exemption</span></label>
+      </div>
+      <div class="result" id="fr-out" aria-live="polite"></div>
+      <p class="note">Use the full bilingual checker at <a href="https://francopath.com/tools/france-2026-checker/">FrancoPath France 2026 Checker</a>, prepare with <a href="https://francopath.com/tcf-irn/">TCF IRN Practice</a>, and train on the 40-question <a href="https://francopath.com/examen-civique/">Examen Civique Mock Test</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>France 2026 Requirements Summary (Effective January 1, 2026)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Procedure</th>
+              <th>Before 2026</th>
+              <th>2026 French Level</th>
+              <th>Examen Civique</th>
+              <th>Age 65+ Rule</th>
+            </tr>
+          </thead>
+          <tbody id="fr-rows"></tbody>
+        </table>
+      </div>
+      <p class="note">Examen Civique format: 40 multiple-choice questions in French on computer, 45 minutes, pass mark 32/40 (80%), no expiry date on pass attestation. TCF IRN format: 4 mandatory tests in 1h35 (25 listening MCQ, 25 reading MCQ, 3 writing tasks, 3 speaking tasks), attestation valid 2 years.</p>
+    </div>
+  </section>
+
+  <!-- CANONICAL FRANCOPATH TOOLS & GUIDES -->
+  <section class="card" aria-label="FrancoPath free tools and guides">
+    <h2>Free FrancoPath Practice Tools &amp; 2026 Guides</h2>
+    <div class="links-grid">
+      <a class="link-card" href="https://francopath.com/tcf-canada/mock-test/">
+        <strong>TCF Canada Mock Test</strong>
+        <span>Full timed Express Entry simulation with instant NCLC estimate.</span>
+      </a>
+      <a class="link-card" href="https://francopath.com/tef-canada/mock-test/">
+        <strong>TEF Canada Mock Test</strong>
+        <span>Timed TEF Canada practice mapped to IRCC NCLC 4 to 10 bands.</span>
+      </a>
+      <a class="link-card" href="https://francopath.com/tcf-irn/">
+        <strong>TCF IRN Prep (A2, B1, B2)</strong>
+        <span>4-skill practice for French CSP, Resident Card, and Naturalisation.</span>
+      </a>
+      <a class="link-card" href="https://francopath.com/examen-civique/">
+        <strong>Examen Civique Practice</strong>
+        <span>40-question timed mocks (32/40 = 80% pass target) for CSP, CR, and Naturalisation.</span>
+      </a>
+      <a class="link-card" href="https://francopath.com/tools/writing-checker/">
+        <strong>Free Writing Checker</strong>
+        <span>Check word counts, structure, and calibrated writing feedback.</span>
+      </a>
+      <a class="link-card" href="https://francopath.com/tools/france-2026-checker/">
+        <strong>France 2026 Law Checker</strong>
+        <span>Full bilingual (EN/FR) eligibility checker with Legifrance citations.</span>
+      </a>
+      <a class="link-card" href="https://francopath.com/compare-ai-french-exams/">
+        <strong>AI French Exam Grading Comparison</strong>
+        <span>5 side-by-side grading duels comparing generic AI vs calibrated rubrics.</span>
+      </a>
+      <a class="link-card" href="https://francopath.com/guides/tcf-tef-prep-prices-2026/">
+        <strong>2026 TCF &amp; TEF Prep Prices</strong>
+        <span>Dated December 2026 price comparison across free sites, courses, tutors, and passes.</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Open Data JSON:</strong> <a href="tcf_tef_france_2026_cutoffs.json">tcf_tef_france_2026_cutoffs.json</a> (CC BY 4.0, updated December 17, 2026). Official references: <a href="https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/standard-requirements/language-requirements/test-equivalency-charts.html" rel="noopener">IRCC Test Equivalency Charts</a>, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34501?lang=fr" rel="noopener">service-public.gouv.fr (F34501)</a>, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F39530" rel="noopener">service-public.gouv.fr (F39530)</a>, and <a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051900519" rel="noopener">Legifrance Decree no. 2025-648</a>.</p>
+    <p><strong>Disclaimer:</strong> All conversions and eligibility outputs on this page are indicative estimates for informational purposes only. FrancoPath is independent and not affiliated with IRCC, France Education international, CCI Paris Ile-de-France, or any French government body. Always verify official rules on canada.ca, service-public.gouv.fr, or with your prefecture. Maintained by <a href="https://francopath.com/">FrancoPath</a>.</p>
+  </footer>
+</main>
+<script>
+const TCF = {
+  CO: [[10,549,699],[9,523,548],[8,503,522],[7,458,502],[6,398,457],[5,369,397],[4,331,368]],
+  CE: [[10,549,699],[9,524,548],[8,499,523],[7,453,498],[6,406,452],[5,375,405],[4,342,374]],
+  EE: [[10,16,20],[9,14,15],[8,12,13],[7,10,11],[6,7,9],[5,6,6],[4,4,5]],
+  EO: [[10,16,20],[9,14,15],[8,12,13],[7,10,11],[6,7,9],[5,6,6],[4,4,5]]
+};
+const TEF = {
+  CO: [[10,316,360],[9,298,315],[8,280,297],[7,249,279],[6,217,248],[5,181,216],[4,145,180]],
+  CE: [[10,263,300],[9,248,262],[8,233,247],[7,207,232],[6,181,206],[5,151,180],[4,121,150]],
+  EE: [[10,393,450],[9,371,392],[8,349,370],[7,310,348],[6,271,309],[5,226,270],[4,181,225]],
+  EO: [[10,393,450],[9,371,392],[8,349,370],[7,310,348],[6,271,309],[5,226,270],[4,181,225]]
+};
+const FRANCE = [
+  {
+    id: "csp",
+    name: "First multi-year card (CSP, 2 to 4 years)",
+    before: "None",
+    cefr: "A2",
+    civique: "Yes (CSP version, 32/40 = 80%)",
+    age: "Exempt if over 65 (language and civic exam)",
+    range: "200 to 299 (CO/CE), 2 to 5/20 (EE/EO)",
+    ageExempt: true
+  },
+  {
+    id: "cr",
+    name: "First 10-year resident card (CR)",
+    before: "A2",
+    cefr: "B1",
+    civique: "Yes (CR version, 32/40 = 80%)",
+    age: "Exempt if over 65 (language and civic exam)",
+    range: "300 to 399 (CO/CE), 6 to 9/20 (EE/EO)",
+    ageExempt: true
+  },
+  {
+    id: "naturalisation",
+    name: "French citizenship (decree or marriage)",
+    before: "B1",
+    cefr: "B2",
+    civique: "Yes (Naturalisation version, 32/40 = 80%, plus interview)",
+    age: "No general 65+ exemption (only refugees/stateless 70+ with 15+ years in France)",
+    range: "400 to 499 (CO/CE), 10 to 13/20 (EE/EO)",
+    ageExempt: false
+  }
+];
+
+const $ = (id) => document.getElementById(id);
+
+function toNclc(scale, val) {
+  const n = Number(val);
+  if (!Number.isFinite(n)) return 0;
+  for (const [lvl, min, max] of scale) {
+    if (n >= min && n <= max) return lvl;
+  }
+  return 0;
+}
+
+function fmtRange(scale, lvl) {
+  const row = scale.find((r) => r[0] === lvl);
+  if (!row) return "-";
+  return row[1] === row[2] ? String(row[1]) : row[1] + " to " + row[2];
+}
+
+function buildTable(tbodyId, scales) {
+  const tb = $(tbodyId);
+  const levels = [10, 9, 8, 7, 6, 5, 4];
+  levels.forEach((lvl) => {
+    const tr = document.createElement("tr");
+    if (lvl === 7) tr.className = "hl";
+    const cells = [
+      ["NCLC Level", "NCLC " + lvl + (lvl === 7 ? " (CRS Bonus Cutoff)" : "")],
+      ["Listening (CO)", fmtRange(scales.CO, lvl)],
+      ["Reading (CE)", fmtRange(scales.CE, lvl)],
+      ["Writing (EE)", fmtRange(scales.EE, lvl)],
+      ["Speaking (EO)", fmtRange(scales.EO, lvl)]
+    ];
+    cells.forEach(([label, text]) => {
+      const td = document.createElement("td");
+      td.dataset.l = label;
+      td.textContent = text;
+      tr.appendChild(td);
+    });
+    tb.appendChild(tr);
+  });
+}
+
+function renderCanada(prefix, scales) {
+  const co = toNclc(scales.CO, $(prefix + "-co").value);
+  const ce = toNclc(scales.CE, $(prefix + "-ce").value);
+  const ee = toNclc(scales.EE, $(prefix + "-ee").value);
+  const eo = toNclc(scales.EO, $(prefix + "-eo").value);
+  const hasEn = $(prefix + "-en").checked;
+  const minNclc = Math.min(co, ce, ee, eo);
+  const out = $(prefix + "-out");
+
+  const label = (n) => (n >= 4 ? "NCLC " + n : "Below NCLC 4");
+  const skillsHtml =
+    '<div class="badges">' +
+    '<span class="badge ' + (co >= 7 ? "ok" : "warn") + '">CO: ' + label(co) + "</span>" +
+    '<span class="badge ' + (ce >= 7 ? "ok" : "warn") + '">CE: ' + label(ce) + "</span>" +
+    '<span class="badge ' + (ee >= 7 ? "ok" : "warn") + '">EE: ' + label(ee) + "</span>" +
+    '<span class="badge ' + (eo >= 7 ? "ok" : "warn") + '">EO: ' + label(eo) + "</span>" +
+    "</div>";
+
+  if (minNclc >= 7) {
+    const bonus = hasEn ? 50 : 25;
+    out.className = "result ok";
+    out.innerHTML =
+      "<strong>Indicative result: NCLC " + minNclc + " minimum across all 4 skills.</strong>" +
+      skillsHtml +
+      "<div>CRS French bonus hint: <strong>+" + bonus + " CRS points</strong> (" +
+      (hasEn
+        ? "NCLC 7+ in all 4 French skills plus English CLB 5+ in all 4 skills"
+        : "NCLC 7+ in all 4 French skills with English CLB 4 or lower") +
+      ") and eligible for Express Entry French-language category draws.</div>";
+  } else {
+    const weak = [];
+    if (co < 7) weak.push("Listening (need " + scales.CO.find((r) => r[0] === 7)[1] + "+)");
+    if (ce < 7) weak.push("Reading (need " + scales.CE.find((r) => r[0] === 7)[1] + "+)");
+    if (ee < 7) weak.push("Writing (need " + scales.EE.find((r) => r[0] === 7)[1] + "+)");
+    if (eo < 7) weak.push("Speaking (need " + scales.EO.find((r) => r[0] === 7)[1] + "+)");
+    out.className = "result warn";
+    out.innerHTML =
+      "<strong>Indicative result: Lowest skill is " + label(minNclc) + " (0 CRS French bonus yet).</strong>" +
+      skillsHtml +
+      "<div>To reach NCLC 7 in all 4 skills (+25 or +50 CRS bonus), improve: " + weak.join(", ") + ".</div>";
+  }
+}
+
+function buildFranceTable() {
+  const tb = $("fr-rows");
+  FRANCE.forEach((p) => {
+    const tr = document.createElement("tr");
+    const cells = [
+      ["Procedure", p.name],
+      ["Before 2026", p.before],
+      ["2026 French Level", p.cefr],
+      ["Examen Civique", p.civique],
+      ["Age 65+ Rule", p.age]
+    ];
+    cells.forEach(([label, text]) => {
+      const td = document.createElement("td");
+      td.dataset.l = label;
+      td.textContent = text;
+      tr.appendChild(td);
+    });
+    tb.appendChild(tr);
+  });
+}
+
+function renderFrance() {
+  const procId = $("fr-proc").value;
+  const p = FRANCE.find((x) => x.id === procId);
+  const hasDiploma = $("fr-diploma").checked;
+  const over65 = $("fr-65").checked;
+  const health = $("fr-health").checked;
+  const out = $("fr-out");
+
+  let langMsg = "";
+  let civMsg = "";
+  let tone = "result";
+
+  if (p.ageExempt && over65) {
+    langMsg = "Exempt from the French language test (over 65 for first CSP or CR).";
+    civMsg = "Exempt from the Examen Civique (over 65 for first CSP or CR).";
+    tone = "result ok";
+  } else if (health) {
+    langMsg = "Possible language exemption or test adjustments with an official medical certificate (subject to prefecture approval).";
+    civMsg = "Possible Examen Civique adjustments or exemption with a medical certificate (subject to prefecture approval).";
+    tone = "result warn";
+  } else {
+    if (hasDiploma) {
+      langMsg = "No TCF IRN needed if your French diploma is officially accepted at level " + p.cefr + "+ (foreign diplomas taught in French are not accepted).";
+    } else {
+      langMsg = "Level " + p.cefr + " required via TCF IRN or TEF IRN (indicative TCF range: " + p.range + "; attestation valid 2 years).";
+    }
+    if (procId === "naturalisation" && over65) {
+      civMsg = "No general over-65 exemption for citizenship. Confirm your exact case with your prefecture; Examen Civique (Naturalisation version, 32/40 = 80%) and assimilation interview normally apply.";
+      tone = "result warn";
+    } else {
+      civMsg = "Required: Examen Civique (" + p.civique + ", 45 minutes on computer, pass attestation has no expiry date). Note: a French diploma does not exempt you from the Examen Civique.";
+      tone = "result";
+    }
+  }
+
+  out.className = tone;
+  out.innerHTML =
+    "<strong>" + p.name + "</strong>" +
+    '<div class="badges"><span class="badge">Target French: ' + p.cefr + '</span><span class="badge">Examen Civique: 32/40 (80%)</span></div>' +
+    "<p style='margin:6px 0'><strong>Language rule:</strong> " + langMsg + "</p>" +
+    "<p style='margin:6px 0 0'><strong>Civic exam rule:</strong> " + civMsg + "</p>";
+}
+
+// Tabs
+const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+tabs.forEach((tab) => {
+  tab.addEventListener("click", () => {
+    tabs.forEach((t) => t.setAttribute("aria-selected", String(t === tab)));
+    panels.forEach((p) => p.classList.toggle("active", p.id === tab.getAttribute("aria-controls")));
+  });
+});
+
+// Init
+buildTable("tcf-rows", TCF);
+buildTable("tef-rows", TEF);
+buildFranceTable();
+
+["tcf-co","tcf-ce","tcf-ee","tcf-eo","tcf-en"].forEach((id) => $(id).addEventListener("input", () => renderCanada("tcf", TCF)));
+["tef-co","tef-ce","tef-ee","tef-eo","tef-en"].forEach((id) => $(id).addEventListener("input", () => renderCanada("tef", TEF)));
+["fr-proc","fr-diploma","fr-65","fr-health"].forEach((id) => $(id).addEventListener("change", renderFrance));
+
+renderCanada("tcf", TCF);
+renderCanada("tef", TEF);
+renderFrance();
+</script>
+</body>
+</html>

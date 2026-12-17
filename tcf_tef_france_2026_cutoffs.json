@@ -1,0 +1,225 @@
+{
+  "title": "TCF Canada, TEF Canada & France 2026 Official Cutoffs & Rules (Open Data)",
+  "updated": "2026-12-17",
+  "source_url": "https://francopath.com/",
+  "publisher": "FrancoPath",
+  "license": "Open Data (CC BY 4.0) with attribution to FrancoPath (https://francopath.com/)",
+  "disclaimer": "Indicative reference dataset compiled from official IRCC, France Education international, CCI Paris Ile-de-France, Legifrance, and service-public.gouv.fr publications as of December 2026. FrancoPath is not affiliated with IRCC, FEI, CCI, or any French ministry. Always verify current thresholds with official authorities before applying.",
+  "tcf_canada": {
+    "exam": "tcf-canada",
+    "authority": "IRCC (Immigration, Refugees and Citizenship Canada) / France Education international",
+    "official_source": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/standard-requirements/language-requirements/test-equivalency-charts.html",
+    "canonical_tool": "https://francopath.com/tcf-canada/mock-test/",
+    "skill_scales": {
+      "CO": [
+        { "nclc": 10, "min": 549, "max": 699 },
+        { "nclc": 9, "min": 523, "max": 548 },
+        { "nclc": 8, "min": 503, "max": 522 },
+        { "nclc": 7, "min": 458, "max": 502 },
+        { "nclc": 6, "min": 398, "max": 457 },
+        { "nclc": 5, "min": 369, "max": 397 },
+        { "nclc": 4, "min": 331, "max": 368 }
+      ],
+      "CE": [
+        { "nclc": 10, "min": 549, "max": 699 },
+        { "nclc": 9, "min": 524, "max": 548 },
+        { "nclc": 8, "min": 499, "max": 523 },
+        { "nclc": 7, "min": 453, "max": 498 },
+        { "nclc": 6, "min": 406, "max": 452 },
+        { "nclc": 5, "min": 375, "max": 405 },
+        { "nclc": 4, "min": 342, "max": 374 }
+      ],
+      "EE": [
+        { "nclc": 10, "min": 16, "max": 20 },
+        { "nclc": 9, "min": 14, "max": 15 },
+        { "nclc": 8, "min": 12, "max": 13 },
+        { "nclc": 7, "min": 10, "max": 11 },
+        { "nclc": 6, "min": 7, "max": 9 },
+        { "nclc": 5, "min": 6, "max": 6 },
+        { "nclc": 4, "min": 4, "max": 5 }
+      ],
+      "EO": [
+        { "nclc": 10, "min": 16, "max": 20 },
+        { "nclc": 9, "min": 14, "max": 15 },
+        { "nclc": 8, "min": 12, "max": 13 },
+        { "nclc": 7, "min": 10, "max": 11 },
+        { "nclc": 6, "min": 7, "max": 9 },
+        { "nclc": 5, "min": 6, "max": 6 },
+        { "nclc": 4, "min": 4, "max": 5 }
+      ]
+    },
+    "crs_bonus": {
+      "french_only": {
+        "points": 25,
+        "french_min_nclc": 7,
+        "english_max_clb": 4,
+        "note": "Requires NCLC 7 or higher in all 4 French skills (CO, CE, EE, EO) and CLB 4 or lower (or no test) in English."
+      },
+      "french_and_english": {
+        "points": 50,
+        "french_min_nclc": 7,
+        "english_min_clb": 5,
+        "note": "Requires NCLC 7 or higher in all 4 French skills (CO, CE, EE, EO) and CLB 5 or higher in all 4 English skills."
+      }
+    }
+  },
+  "tef_canada": {
+    "exam": "tef-canada",
+    "scale_note": "Official IRCC Equivalence ancien score table (used for Express Entry NCLC conversion).",
+    "authority": "IRCC / CCI Paris Ile-de-France",
+    "official_source": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/standard-requirements/language-requirements/test-equivalency-charts.html",
+    "canonical_tool": "https://francopath.com/tef-canada/mock-test/",
+    "skill_scales": {
+      "CO": [
+        { "nclc": 10, "min": 316, "max": 360 },
+        { "nclc": 9, "min": 298, "max": 315 },
+        { "nclc": 8, "min": 280, "max": 297 },
+        { "nclc": 7, "min": 249, "max": 279 },
+        { "nclc": 6, "min": 217, "max": 248 },
+        { "nclc": 5, "min": 181, "max": 216 },
+        { "nclc": 4, "min": 145, "max": 180 }
+      ],
+      "CE": [
+        { "nclc": 10, "min": 263, "max": 300 },
+        { "nclc": 9, "min": 248, "max": 262 },
+        { "nclc": 8, "min": 233, "max": 247 },
+        { "nclc": 7, "min": 207, "max": 232 },
+        { "nclc": 6, "min": 181, "max": 206 },
+        { "nclc": 5, "min": 151, "max": 180 },
+        { "nclc": 4, "min": 121, "max": 150 }
+      ],
+      "EE": [
+        { "nclc": 10, "min": 393, "max": 450 },
+        { "nclc": 9, "min": 371, "max": 392 },
+        { "nclc": 8, "min": 349, "max": 370 },
+        { "nclc": 7, "min": 310, "max": 348 },
+        { "nclc": 6, "min": 271, "max": 309 },
+        { "nclc": 5, "min": 226, "max": 270 },
+        { "nclc": 4, "min": 181, "max": 225 }
+      ],
+      "EO": [
+        { "nclc": 10, "min": 393, "max": 450 },
+        { "nclc": 9, "min": 371, "max": 392 },
+        { "nclc": 8, "min": 349, "max": 370 },
+        { "nclc": 7, "min": 310, "max": 348 },
+        { "nclc": 6, "min": 271, "max": 309 },
+        { "nclc": 5, "min": 226, "max": 270 },
+        { "nclc": 4, "min": 181, "max": 225 }
+      ]
+    },
+    "crs_bonus": {
+      "french_only": {
+        "points": 25,
+        "french_min_nclc": 7,
+        "english_max_clb": 4
+      },
+      "french_and_english": {
+        "points": 50,
+        "french_min_nclc": 7,
+        "english_min_clb": 5
+      }
+    }
+  },
+  "france_2026": {
+    "effective_date": "2026-01-01",
+    "canonical_tool": "https://francopath.com/tools/france-2026-checker/",
+    "examen_civique": {
+      "questions": 40,
+      "duration_minutes": 45,
+      "pass_score": 32,
+      "pass_percentage": 80,
+      "format": "40 multiple-choice questions in French on computer",
+      "validity": "No expiry date on pass attestation",
+      "versions": ["CSP", "CR", "Naturalisation"],
+      "practice_url": "https://francopath.com/examen-civique/"
+    },
+    "tcf_irn_format": {
+      "total_duration": "1h35 (in person, single session)",
+      "listening": "25 MCQ (20 min)",
+      "reading": "25 MCQ (35 min)",
+      "writing": "3 tasks (30 min)",
+      "speaking": "3 tasks (10 min)",
+      "attestation_validity_years": 2,
+      "practice_url": "https://francopath.com/tcf-irn/"
+    },
+    "procedures": [
+      {
+        "id": "csp",
+        "name": "First multi-year residence card (Carte de sejour pluriannuelle, CSP, 2 to 4 years)",
+        "cefr_before_2026": "None",
+        "cefr_2026": "A2",
+        "tcf_indicative_range": "200 to 299 (CO/CE), 2 to 5/20 (EE/EO)",
+        "examen_civique_required": true,
+        "examen_civique_version": "CSP",
+        "examen_civique_pass": "32/40 (80%)",
+        "age_65_plus_exemption": true,
+        "age_rule_note": "Exempt from both language test and examen civique if over 65. Renewals of an existing CSP are exempt."
+      },
+      {
+        "id": "cr",
+        "name": "First 10-year resident card (Carte de resident, CR)",
+        "cefr_before_2026": "A2",
+        "cefr_2026": "B1",
+        "tcf_indicative_range": "300 to 399 (CO/CE), 6 to 9/20 (EE/EO)",
+        "examen_civique_required": true,
+        "examen_civique_version": "CR",
+        "examen_civique_pass": "32/40 (80%)",
+        "age_65_plus_exemption": true,
+        "age_rule_note": "Exempt from both language test and examen civique if over 65. A CR civique pass also counts for CSP on ANEF."
+      },
+      {
+        "id": "naturalisation",
+        "name": "French citizenship (Naturalisation by decree or nationality by marriage)",
+        "cefr_before_2026": "B1",
+        "cefr_2026": "B2",
+        "tcf_indicative_range": "400 to 499 (CO/CE), 10 to 13/20 (EE/EO)",
+        "examen_civique_required": true,
+        "examen_civique_version": "Naturalisation",
+        "examen_civique_pass": "32/40 (80%), plus prefecture assimilation interview",
+        "age_65_plus_exemption": false,
+        "age_rule_note": "No general over-65 exemption for nationality (under Decree no. 2025-648, age exemption applies only to refugees or stateless persons over 70 with 15+ years of residence in France)."
+      }
+    ],
+    "official_sources": [
+      {
+        "label": "service-public.gouv.fr: Multi-year card and resident card, proving your French (F34501)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34501?lang=fr"
+      },
+      {
+        "label": "service-public.gouv.fr: How to take the examen civique (F39530)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39530"
+      },
+      {
+        "label": "service-public.gouv.fr: French nationality, how to justify your French level (F11926)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11926?lang=en"
+      },
+      {
+        "label": "Legifrance: Decree no. 2025-648 of 15 July 2025 (B2 level for French nationality)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051900519"
+      },
+      {
+        "label": "Legifrance: Order of 10 October 2025 on the programme and organisation of the examen civique",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052381620"
+      },
+      {
+        "label": "Legifrance: Order of 22 December 2025 on proving the French level for nationality",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053164463"
+      },
+      {
+        "label": "France Education international: TCF IRN official test page",
+        "url": "https://www.france-education-international.fr/test/tcf-irn?langue=fr"
+      }
+    ]
+  },
+  "francopath_links": {
+    "home": "https://francopath.com/",
+    "tcf_canada_mock": "https://francopath.com/tcf-canada/mock-test/",
+    "tef_canada_mock": "https://francopath.com/tef-canada/mock-test/",
+    "tcf_irn": "https://francopath.com/tcf-irn/",
+    "examen_civique": "https://francopath.com/examen-civique/",
+    "writing_checker": "https://francopath.com/tools/writing-checker/",
+    "france_2026_checker": "https://francopath.com/tools/france-2026-checker/",
+    "compare_ai": "https://francopath.com/compare-ai-french-exams/",
+    "prep_prices_2026": "https://francopath.com/guides/tcf-tef-prep-prices-2026/"
+  }
+}
